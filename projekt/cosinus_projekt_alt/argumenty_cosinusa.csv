@@ -1,12 +1,6 @@
-# Wpisz argumenty x, po jednym w kazdym wierszu.
-# Uzywaj kropki jako separatora dziesietnego; x musza rosnac.
+# Argumenty x wpisane przez uzytkownika w konsoli.
 x
--6.283185307179586
--4.71238898038469
--3.141592653589793
--1.5707963267948966
-0
-1.5707963267948966
-3.141592653589793
-4.71238898038469
-6.283185307179586
+3
+5
+7
+9
